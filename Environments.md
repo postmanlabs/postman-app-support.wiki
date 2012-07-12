@@ -4,4 +4,4 @@ Often while working with APIs you will need to have different setups. These migh
 
 ![List environments](http://www.rickreation.com/postman/environments-list.jpg)
 
-Variables can be used in the following form - {{variable}}. The string {{variable}} will be replaced with it's corresponding value. For example, for an environment variable 'url' with the value 'http://localhost' , you will have to use {{url}} in the request URL field. {{url}] will be replaced by http://localhost when the request is sent. 
+Variables can be used in the following form - {{variable}}. The string {{variable}} will be replaced with it's corresponding value. For example, for an environment variable 'url' with the value 'http://localhost' , you will have to use {{url}} in the request URL field. {{url}} will be replaced by http://localhost when the request is sent. 
