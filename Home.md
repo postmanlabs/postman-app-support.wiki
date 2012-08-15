@@ -20,4 +20,13 @@ Postman helps you be more efficient while working with APIs. Postman is a scratc
 1. [Creating and sending requests](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Creating-and-sending-requests)
 2. [Environments](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Environments)
 3. [Collections](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Collections)
+4. [Proxy]()
 
+### Testing
+Chrome has disabled externally hosted crx files so I can not give a link to the extension. To install Postman without the Chrome Web Store:
+
+1. Checkout the repository code or download a [zip file](http://getpostman.com/chrome.zip) and unpack it.
+2. Go to Tools > Extensions inside Chrome by clicking on the wrench icon on top right.
+3. Select "Load unpacked extension"
+4. Select the "chrome" folder with manifest.json in it's root
+5. Postman will be installed as a developer extension.
