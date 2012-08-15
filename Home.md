@@ -29,4 +29,4 @@ Chrome has disabled externally hosted crx files so I can not give a link to the 
 2. Go to Tools > Extensions inside Chrome by clicking on the wrench icon on top right.
 3. Select "Load unpacked extension"
 4. Select the "chrome" folder with manifest.json in it's root
-5. Postman will be installed as a developer extension.
+5. Postman will be installed as a developer extension. The installation from the Chrome Web Store will remain independent.
