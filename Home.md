@@ -20,7 +20,7 @@ Postman helps you be more efficient while working with APIs. Postman is a scratc
 1. [Creating and sending requests](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Creating-and-sending-requests)
 2. [Environments](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Environments)
 3. [Collections](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Collections)
-4. [Proxy]()
+4. [Proxy](https://github.com/a85/POSTMan-Chrome-Extension/wiki/Postman-Proxy)
 
 ### Testing
 Chrome has disabled externally hosted crx files so I can not give a link to the extension. To install Postman without the Chrome Web Store:
