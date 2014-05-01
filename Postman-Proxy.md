@@ -1,4 +1,4 @@
-The Postman Proxy server is a simple Twisted based Python script which allows you to send headers restricted by Chrome and the XMLHttpRequest specificiation. Due to these restrictions the following headers are blocked:
+The Postman Proxy server is a simple Twisted based Python script which allows you to send headers restricted by Chrome and the XMLHttpRequest specification. Due to these restrictions the following headers are blocked:
 
 * Accept-Charset
 * Accept-Encoding
